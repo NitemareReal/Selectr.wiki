@@ -273,3 +273,12 @@ selector.enable();
 ```
 
 ---
+
+### reload()
+#### Usage: `single`, `multi`
+
+Reload all data from select element and reset internal state.
+
+```javascript
+selector.reload();
+```
